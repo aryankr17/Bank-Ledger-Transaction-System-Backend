@@ -16,6 +16,15 @@ app.use(cookieParser())
 
 
 //using routes
+
+
+app.get("/",(req,res)=>{
+  //for testing and initiating the project on production
+   res.send("Ledger Service is up and running")
+})
+
+
+
 app.use("/api/auth",authRouter)
 app.use("/api/accounts",accountRouter)
 app.use("/api/transactions",transactionRoutes)
